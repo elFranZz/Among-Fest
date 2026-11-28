@@ -1,0 +1,8 @@
+{
+  "name": "Among Fest",
+  "short_name": "Among Fest",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#100921",
+  "theme_color": "#17072d"
+}
